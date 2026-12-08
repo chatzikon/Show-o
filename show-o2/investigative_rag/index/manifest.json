@@ -13,9 +13,15 @@
     "VR-010",
     "VR-011",
     "VR-012",
-    "VR-013"
+    "VR-013",
+    "VR-014",
+    "VR-015",
+    "VR-016",
+    "VR-017",
+    "VR-018",
+    "VR-019"
   ],
   "dimension": 384,
-  "corpus_sha256": "3e148ea032902a198e07ffdf4b956fc770edb1277a136ff572145da779ce80fd",
+  "corpus_sha256": "2c4083d87728a1a0e0ce691abc24fb7dcc8a2abf968ca250660a3b1da70dce56",
   "similarity": "cosine_using_normalized_inner_product"
 }
