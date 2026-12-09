@@ -153,6 +153,40 @@ def structured_prompt(existing_prompt, retrieved_records):
     )
 
 
+
+
+def normalize_keywords(values, limit=10):
+    """Clean, deduplicate and bound generated search tags."""
+    if not isinstance(values, list):
+        return []
+    out, seen = [], set()
+    for value in values:
+        if not isinstance(value, str):
+            continue
+        value = re.sub(r"\s+", " ", value).strip(" \t\n\r.,;:\"'`-•")
+        if not value or len(value) > 80 or len(value.split()) > 7:
+            continue
+        key = value.casefold()
+        if key not in seen:
+            out.append(value)
+            seen.add(key)
+        if len(out) >= limit:
+            break
+    return out
+
+
+def keyword_prompt(image_description, validated_findings):
+    from .controlled_keywords import keyword_prompt as _controlled_keyword_prompt
+    return _controlled_keyword_prompt(image_description, validated_findings)
+
+
+
+def parse_keyword_output(raw_output, validated_findings):
+    from .controlled_keywords import parse_keyword_output as _controlled_parse_keyword_output
+    return _controlled_parse_keyword_output(raw_output, validated_findings)
+
+
+
 def _unfence(s):
     s = s.strip()
     match = re.fullmatch(r"```(?:json)?\s*(.*?)\s*```", s, flags=re.I | re.S)
