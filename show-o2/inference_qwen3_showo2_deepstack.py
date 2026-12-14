@@ -697,13 +697,42 @@ def main():
         "alphas": args.alphas,
         "max_new_tokens": args.max_new_tokens,
         # RAG settings change the run identity only in RAG mode.
-        **({"rag": args.rag_provenance,
-            "rag_min_score": args.rag_min_score,
-            "rag_observation_max_tokens": args.rag_observation_max_tokens,
-            "rag_output_format": OUTPUT_FORMAT_VERSION,
-            "rag_structured_max_new_tokens": args.rag_structured_max_new_tokens,
-            "rag_observation_prompt": OBSERVATION_PROMPT}
-           if args.use_rag else {}),
+        **({
+               "rag": args.rag_provenance,
+               "rag_min_score": args.rag_min_score,
+               "rag_observation_max_tokens":
+                   args.rag_observation_max_tokens,
+               "rag_output_format": OUTPUT_FORMAT_VERSION,
+               "rag_structured_max_new_tokens":
+                   args.rag_structured_max_new_tokens,
+               "rag_observation_prompt": OBSERVATION_PROMPT,
+
+               "rag_method": "multiview_rrf",
+
+               "rag_reasoning_top_k": int(
+                   os.getenv("CMALIGN_REASONING_TOP_K", "7")
+               ),
+
+               "rag_keyword_max_tokens":
+                   RAG_KEYWORD_MAX_TOKENS,
+
+               "rag_keyword_vocabulary_sha256": file_hash(
+                   RAG_DIR / "data" / "keyword_vocabulary.json"
+               ),
+
+               "rag_multiview_sha256": file_hash(
+                   RAG_DIR / "multiview_retrieval.py"
+               ),
+
+               "rag_structured_output_sha256": file_hash(
+                   RAG_DIR / "structured_output.py"
+               ),
+
+               "rag_controlled_keywords_sha256": file_hash(
+                   RAG_DIR / "controlled_keywords.py"
+               ),
+
+           } if args.use_rag else {}),
     }
 
     for image_index, image_path in enumerate(images, start=1):
