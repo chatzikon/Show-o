@@ -1,5 +1,5 @@
 """V2 batch inference: final + DeepStack fusion, with resumable output."""
-
+import os
 import argparse
 import gc
 import hashlib
@@ -28,12 +28,14 @@ from inference_qwen3_showo2_fusion_ablation_batch import (
 #from investigative_rag.inference_support import OBSERVATION_PROMPT, final_prompt
 from models.investigative_rag.inference_support import OBSERVATION_PROMPT, final_prompt
 
-from investigative_rag.structured_output import (
+from models.investigative_rag.structured_output import (
     OUTPUT_FORMAT_VERSION,
     structured_prompt,
     parse_and_validate,
     render_report,
     StructuredOutputError,
+    keyword_prompt,
+    parse_keyword_output,
 )
 
 from qwen3_showo2_deepstack import (
@@ -80,14 +82,15 @@ ALPHAS = [0.5]
 MAX_NEW_TOKENS = 512
 OVERWRITE_EXISTING = False
 USE_RAG = True
-RAG_TOP_K = 5
+RAG_TOP_K = 9
 RAG_MIN_SCORE = None  # Do not use an uncalibrated similarity cutoff.
 RAG_DIR = SCRIPT_DIR / "models" / "investigative_rag"
 RAG_OBSERVATION_MAX_TOKENS = 300
+RAG_KEYWORD_MAX_TOKENS = 512
 SEED = 42
 
 # Increment if you later change inference behavior and want fresh results.
-RUN_SCHEMA = 1
+RUN_SCHEMA = 2
 
 
 RAG_EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
@@ -380,7 +383,7 @@ def process_image(image_path, jobs, checkpoints, args):
                 from models.investigative_rag.multiview_retrieval import (
                     retrieve_context_multiview,
                 )
-                context, retrieved_knowledge = retrieve_context(
+                context, retrieved_knowledge = retrieve_context_multiview(
                     args.rag_retriever, rag_observation,
                     top_k=args.rag_top_k, min_score=args.rag_min_score,
                 )
@@ -413,12 +416,12 @@ def process_image(image_path, jobs, checkpoints, args):
                 clean_up_tokenization_spaces=False,
             )[0]
 
-
-
             validated_findings = None
             structured_warnings = []
             structured_error = None
             raw_model_output = None
+            visual_keywords = []
+            investigative_keywords = []
 
             if args.use_rag:
                 raw_model_output = text
@@ -430,6 +433,60 @@ def process_image(image_path, jobs, checkpoints, args):
                 except StructuredOutputError as exc:
                     structured_error = str(exc)
                     validated_findings = []
+
+                # Pass 3: Keyword extraction
+                investigative_keywords = [
+                    f["vr_title"] for f in validated_findings
+                ]
+
+                if structured_error is None:
+                    try:
+                        keyword_inputs = move_inputs_to_device(
+                            prepare_qwen_inputs(
+                                processor,
+                                image,
+                                keyword_prompt(
+                                    rag_observation,
+                                    validated_findings,
+                                ),
+                            ),
+                            base.DEVICE,
+                        )
+
+                        reset_seed()
+
+                        with patched_image_features(
+                                qwen, final, fused_deep
+                        ):
+                            keyword_ids = qwen.generate(
+                                **keyword_inputs,
+                                max_new_tokens=RAG_KEYWORD_MAX_TOKENS,
+                                do_sample=False,
+                                use_cache=True,
+                            )
+
+                        keyword_output = processor.batch_decode(
+                            keyword_ids[
+                                :, keyword_inputs["input_ids"].shape[1]:
+                            ],
+                            skip_special_tokens=True,
+                            clean_up_tokenization_spaces=False,
+                        )[0]
+
+                        visual_keywords, investigative_keywords = (
+                            parse_keyword_output(
+                                keyword_output,
+                                validated_findings,
+                            )
+                        )
+
+                        del keyword_inputs, keyword_ids
+
+                    except Exception as exc:
+                        structured_warnings.append(
+                            f"Keyword extraction failed: "
+                            f"{type(exc).__name__}: {exc}"
+                        )
 
                 text = render_report(
                     rag_observation,
@@ -449,9 +506,11 @@ def process_image(image_path, jobs, checkpoints, args):
                        "rag_observation": rag_observation,
                        "structured_output_version": OUTPUT_FORMAT_VERSION,
                        "analysis_json": {
-                           "image_description": rag_observation,
-                           "investigative_findings": validated_findings,
-                       } if structured_error is None else None,
+                            "image_description": rag_observation,
+                            "visual_keywords": visual_keywords,
+                            "investigative_findings": validated_findings,
+                            "investigative_keywords": investigative_keywords,
+                        } if structured_error is None else None,
                        "structured_validation_error": structured_error,
                        "structured_validation_warnings": structured_warnings,
                        "raw_model_output": raw_model_output,
@@ -536,7 +595,7 @@ def main():
     args.rag_retriever = None
     args.rag_provenance = None
     if args.use_rag:
-        from models.investigative_rag.multiview_retrieval import initialize_rag
+        from models.investigative_rag.inference_support import initialize_rag
         args.rag_retriever, args.rag_provenance = initialize_rag(
             args.rag_dir, top_k=args.rag_top_k
         )

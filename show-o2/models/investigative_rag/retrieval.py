@@ -91,48 +91,32 @@ class Retriever:
 
 
 def format_context(hits, root=ROOT, max_chars=12000):
-    """Render source-linked knowledge and evidence constraints for the final prompt.
+    """Evidence-first VR briefing; applicability and risk evaluation are separate.
 
-    Source URLs are lookup metadata, not freshly read web content. Entries are
-    included whole; later entries may be omitted to respect the context budget.
+    Retrieved entries are candidates, never automatic findings. Include each
+    complete block if it fits. The same source metadata is retained on disk.
     """
-    source_rows = json.loads(
-        (Path(root) / "data/sources.json").read_text(encoding="utf-8")
-    )
-    sources = {s["source_id"]: s for s in source_rows}
-
-    def as_lines(value):
-        if isinstance(value, list):
-            return "; ".join(
-                json.dumps(v, ensure_ascii=False) if isinstance(v, dict) else str(v)
-                for v in value
-            ) or "none"
-        return str(value) if value is not None else "none"
-
     blocks = []
     length = 0
     for hit in hits:
         row = hit["entry"]
-        refs = "; ".join(
-            f"{sid} ({sources[sid]['title']}): {sources[sid]['url']}"
-            for sid in row.get("source_ids", [])
-        ) or "No external source (negative control)"
-        attack_ids = ", ".join(
-            x["technique_id"] for x in row.get("attack_mappings", [])
-        ) or "none"
+        rule = row.get("finding_rule", {})
         lines = [
             f"Knowledge ID: {row['id']} — {row['title']}",
-            f"Visible cues: {as_lines(row.get('observation_cues', []))}",
-            f"Required visual evidence: {as_lines(row.get('visual_evidence_required', []))}",
-            f"Supported background: {row['source_supported_fact']}",
-            f"Conditional hypothesis: {row['potential_misuse_hypothesis']}",
-            f"Risk preconditions: {as_lines(row.get('risk_preconditions', []))}",
-            f"Alternative explanations: {as_lines(row.get('alternative_explanations', []))}",
-            f"Unsupported inferences: {as_lines(row.get('not_supported_inferences', []))}",
-            f"Verification required: {row['verification_needed']}",
-            f"Recommended output scope: {row.get('recommended_output_scope', 'none')}",
-            f"Sources: {refs}",
-            f"ATT&CK contextual mapping, not evidence: {attack_ids}",
+            "APPLICABILITY — visible evidence: " + rule.get(
+                "positive_visual_evidence", "; ".join(row.get("visual_evidence_required", []))),
+            "REPORTABLE INFORMATION: " + rule.get(
+                "information_exposure", row.get("information_exposed", "")),
+            "EXCLUSIONS — do not apply if: " + rule.get("exclusions", "none"),
+            "CATEGORY BOUNDARIES (comparison guidance, not automatic exclusion): " + "; ".join(
+                f"{other}: {meaning}" for other, meaning in row.get("distinct_from", {}).items()
+            ),
+            "SOURCE-SUPPORTED BACKGROUND (not image evidence): " + row.get("source_supported_fact", ""),
+            "SOURCE IDS: " + ", ".join(row.get("source_ids", [])),
+            "CONDITIONAL SIGNIFICANCE (not a proven event): " + row.get("potential_misuse_hypothesis", ""),
+            "UNSUPPORTED CLAIMS: " + "; ".join(row.get("not_supported_inferences", [])),
+            "RISK / VERIFICATION (NOT prerequisites for reporting visible evidence): "
+            + row.get("finding_rule", {}).get("risk_and_verification", "Independent confirmation may be required to assess consequences or alleged misuse."),
         ]
         block = "\n".join(lines)
         extra = len(block) + (2 if blocks else 0)

@@ -865,6 +865,1861 @@
         "MITRE-T1684.001"
       ],
       "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-058",
+      "label": "Frontal face portrait",
+      "related_vrs": [
+        "VR-001"
+      ],
+      "selection_criteria": "A clearly visible face is presented frontally in a portrait",
+      "interpretation_limit": "Visible portrait characteristics only; not identity, consent or proof of reuse.",
+      "source_basis": [
+        "MITRE-T1589",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-059",
+      "label": "Three-quarter face portrait",
+      "related_vrs": [
+        "VR-001"
+      ],
+      "selection_criteria": "A clear portrait shows the face at a three-quarter angle",
+      "interpretation_limit": "Visible portrait characteristics only; not identity, consent or proof of reuse.",
+      "source_basis": [
+        "MITRE-T1589",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-060",
+      "label": "Side-profile portrait",
+      "related_vrs": [
+        "VR-001"
+      ],
+      "selection_criteria": "A clearly depicted facial profile is the subject of the portrait",
+      "interpretation_limit": "Visible portrait characteristics only; not identity, consent or proof of reuse.",
+      "source_basis": [
+        "MITRE-T1589",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-061",
+      "label": "Close-up facial portrait",
+      "related_vrs": [
+        "VR-001"
+      ],
+      "selection_criteria": "A close-up portrait prominently depicts facial features",
+      "interpretation_limit": "Visible portrait characteristics only; not identity, consent or proof of reuse.",
+      "source_basis": [
+        "MITRE-T1589",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-062",
+      "label": "Selfie composition",
+      "related_vrs": [
+        "VR-001"
+      ],
+      "selection_criteria": "The description explicitly supports a self-taken portrait composition",
+      "interpretation_limit": "Visible portrait characteristics only; not identity, consent or proof of reuse.",
+      "source_basis": [
+        "MITRE-T1589",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-063",
+      "label": "Head-and-shoulders portrait",
+      "related_vrs": [
+        "VR-001"
+      ],
+      "selection_criteria": "The portrait prominently frames the head and shoulders",
+      "interpretation_limit": "Visible portrait characteristics only; not identity, consent or proof of reuse.",
+      "source_basis": [
+        "MITRE-T1589",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-064",
+      "label": "Full-length personal portrait",
+      "related_vrs": [
+        "VR-001"
+      ],
+      "selection_criteria": "A full-length posed portrait also contains a clearly usable visible face",
+      "interpretation_limit": "Visible portrait characteristics only; not identity, consent or proof of reuse.",
+      "source_basis": [
+        "MITRE-T1589",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-065",
+      "label": "Formal business portrait",
+      "related_vrs": [
+        "VR-002"
+      ],
+      "selection_criteria": "A posed portrait shows formal business attire in an explicitly professional context",
+      "interpretation_limit": "Professional presentation only; not employment, credentials or impersonation.",
+      "source_basis": [
+        "MITRE-T1684.001",
+        "MITRE-T1591.004"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-066",
+      "label": "Clinical attire portrait",
+      "related_vrs": [
+        "VR-002"
+      ],
+      "selection_criteria": "A portrait shows recognizable clinical attire in a healthcare-associated context",
+      "interpretation_limit": "Professional presentation only; not employment, credentials or impersonation.",
+      "source_basis": [
+        "MITRE-T1684.001",
+        "MITRE-T1591.004"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-067",
+      "label": "Worksite portrait",
+      "related_vrs": [
+        "VR-002"
+      ],
+      "selection_criteria": "A prominent person is portrayed in an identifiable occupational setting",
+      "interpretation_limit": "Professional presentation only; not employment, credentials or impersonation.",
+      "source_basis": [
+        "MITRE-T1684.001",
+        "MITRE-T1591.004"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-068",
+      "label": "Professional headshot backdrop",
+      "related_vrs": [
+        "VR-002"
+      ],
+      "selection_criteria": "A headshot includes a clearly work-associated backdrop",
+      "interpretation_limit": "Professional presentation only; not employment, credentials or impersonation.",
+      "source_basis": [
+        "MITRE-T1684.001",
+        "MITRE-T1591.004"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-069",
+      "label": "Occupational protective attire",
+      "related_vrs": [
+        "VR-002"
+      ],
+      "selection_criteria": "A portrait depicts protective clothing in an explicitly occupational context",
+      "interpretation_limit": "Professional presentation only; not employment, credentials or impersonation.",
+      "source_basis": [
+        "MITRE-T1684.001",
+        "MITRE-T1591.004"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-070",
+      "label": "Service uniform portrait",
+      "related_vrs": [
+        "VR-002"
+      ],
+      "selection_criteria": "A portrait shows a recognizable service-sector uniform",
+      "interpretation_limit": "Professional presentation only; not employment, credentials or impersonation.",
+      "source_basis": [
+        "MITRE-T1684.001",
+        "MITRE-T1591.004"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-071",
+      "label": "Professional presentation accessories",
+      "related_vrs": [
+        "VR-002"
+      ],
+      "selection_criteria": "A portrait includes distinctive work-associated accessories that support professional presentation",
+      "interpretation_limit": "Professional presentation only; not employment, credentials or impersonation.",
+      "source_basis": [
+        "MITRE-T1684.001",
+        "MITRE-T1591.004"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-072",
+      "label": "Private domestic gathering imagery",
+      "related_vrs": [
+        "VR-003"
+      ],
+      "selection_criteria": "A personal gathering is depicted in a clearly private domestic context",
+      "interpretation_limit": "Visible private context only; not consent or actual circulation.",
+      "source_basis": [
+        "NIST-PRIVACY",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-073",
+      "label": "Personal leisure at home",
+      "related_vrs": [
+        "VR-003"
+      ],
+      "selection_criteria": "A person is shown in a private household leisure setting",
+      "interpretation_limit": "Visible private context only; not consent or actual circulation.",
+      "source_basis": [
+        "NIST-PRIVACY",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-074",
+      "label": "Private celebration imagery",
+      "related_vrs": [
+        "VR-003"
+      ],
+      "selection_criteria": "A personal celebration is shown in a clearly private setting",
+      "interpretation_limit": "Visible private context only; not consent or actual circulation.",
+      "source_basis": [
+        "NIST-PRIVACY",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-075",
+      "label": "Personal keepsake context",
+      "related_vrs": [
+        "VR-003"
+      ],
+      "selection_criteria": "Personal keepsakes are distinctly visible within a private scene involving a person",
+      "interpretation_limit": "Visible private context only; not consent or actual circulation.",
+      "source_basis": [
+        "NIST-PRIVACY",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-076",
+      "label": "Private relaxation imagery",
+      "related_vrs": [
+        "VR-003"
+      ],
+      "selection_criteria": "A person is visibly relaxing in an explicitly private setting",
+      "interpretation_limit": "Visible private context only; not consent or actual circulation.",
+      "source_basis": [
+        "NIST-PRIVACY",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-077",
+      "label": "Personal household activity",
+      "related_vrs": [
+        "VR-003"
+      ],
+      "selection_criteria": "A person is depicted undertaking a personal activity in a clearly private household setting",
+      "interpretation_limit": "Visible private context only; not consent or actual circulation.",
+      "source_basis": [
+        "NIST-PRIVACY",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-078",
+      "label": "Private contextual details",
+      "related_vrs": [
+        "VR-003"
+      ],
+      "selection_criteria": "Distinct personal contextual details beyond generic surroundings are shown in a private photograph",
+      "interpretation_limit": "Visible private context only; not consent or actual circulation.",
+      "source_basis": [
+        "NIST-PRIVACY",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-079",
+      "label": "Sensitive disclosure context",
+      "related_vrs": [
+        "VR-004"
+      ],
+      "selection_criteria": "The finding describes concretely sensitive private content whose disclosure could be harmful",
+      "interpretation_limit": "Privacy sensitivity only; not a threat, coercion, extortion or victimization.",
+      "source_basis": [
+        "ES-ABA",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-080",
+      "label": "Private dignity concern",
+      "related_vrs": [
+        "VR-004"
+      ],
+      "selection_criteria": "Specific sensitive visible content supports a dignity-related privacy concern",
+      "interpretation_limit": "Privacy sensitivity only; not a threat, coercion, extortion or victimization.",
+      "source_basis": [
+        "ES-ABA",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-081",
+      "label": "Sensitive personal circumstance",
+      "related_vrs": [
+        "VR-004"
+      ],
+      "selection_criteria": "An explicitly sensitive personal circumstance is visible rather than merely inferred",
+      "interpretation_limit": "Privacy sensitivity only; not a threat, coercion, extortion or victimization.",
+      "source_basis": [
+        "ES-ABA",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-082",
+      "label": "Sensitive private activity",
+      "related_vrs": [
+        "VR-004"
+      ],
+      "selection_criteria": "The image depicts a materially sensitive private activity supported by the validated finding",
+      "interpretation_limit": "Privacy sensitivity only; not a threat, coercion, extortion or victimization.",
+      "source_basis": [
+        "ES-ABA",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-083",
+      "label": "Sensitive contextual detail",
+      "related_vrs": [
+        "VR-004"
+      ],
+      "selection_criteria": "A specific private contextual detail is described as materially sensitive",
+      "interpretation_limit": "Privacy sensitivity only; not a threat, coercion, extortion or victimization.",
+      "source_basis": [
+        "ES-ABA",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-084",
+      "label": "Sensitive disclosure impact",
+      "related_vrs": [
+        "VR-004"
+      ],
+      "selection_criteria": "The finding explains a concrete privacy impact of disclosing the sensitive visible material",
+      "interpretation_limit": "Privacy sensitivity only; not a threat, coercion, extortion or victimization.",
+      "source_basis": [
+        "ES-ABA",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-085",
+      "label": "Heightened personal privacy sensitivity",
+      "related_vrs": [
+        "VR-004"
+      ],
+      "selection_criteria": "The finding establishes materially greater sensitivity than ordinary private imagery based on visible content",
+      "interpretation_limit": "Privacy sensitivity only; not a threat, coercion, extortion or victimization.",
+      "source_basis": [
+        "ES-ABA",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-086",
+      "label": "Child privacy in domestic context",
+      "related_vrs": [
+        "VR-005"
+      ],
+      "selection_criteria": "A child is visible in an explicitly residential context supporting the validated finding",
+      "interpretation_limit": "General privacy context only; never identify or locate a child, school or residence.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-087",
+      "label": "Child privacy in educational context",
+      "related_vrs": [
+        "VR-005"
+      ],
+      "selection_criteria": "A child is visible in an explicitly educational setting supported by visible context",
+      "interpretation_limit": "General privacy context only; never identify or locate a child, school or residence.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-088",
+      "label": "Child privacy in recreational context",
+      "related_vrs": [
+        "VR-005"
+      ],
+      "selection_criteria": "A child is visible in a distinctive recreational venue context",
+      "interpretation_limit": "General privacy context only; never identify or locate a child, school or residence.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-089",
+      "label": "Child privacy in community setting",
+      "related_vrs": [
+        "VR-005"
+      ],
+      "selection_criteria": "A child is shown in a distinctive community venue setting",
+      "interpretation_limit": "General privacy context only; never identify or locate a child, school or residence.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-090",
+      "label": "Child privacy in organized activity",
+      "related_vrs": [
+        "VR-005"
+      ],
+      "selection_criteria": "A child participates in an organized activity with a meaningful venue context",
+      "interpretation_limit": "General privacy context only; never identify or locate a child, school or residence.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-091",
+      "label": "Child privacy in outdoor venue",
+      "related_vrs": [
+        "VR-005"
+      ],
+      "selection_criteria": "A child is visible in a distinctive outdoor venue context, not a generic outdoor scene",
+      "interpretation_limit": "General privacy context only; never identify or locate a child, school or residence.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-092",
+      "label": "Child contextual disclosure concern",
+      "related_vrs": [
+        "VR-005"
+      ],
+      "selection_criteria": "The finding describes a concrete child privacy concern arising from visible location context",
+      "interpretation_limit": "General privacy context only; never identify or locate a child, school or residence.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-093",
+      "label": "Posed group photograph",
+      "related_vrs": [
+        "VR-006"
+      ],
+      "selection_criteria": "Multiple people are visibly posing together",
+      "interpretation_limit": "Visible co-presence only; not identity, kinship, friendship or consent.",
+      "source_basis": [
+        "NIST-PRIVACY",
+        "MITRE-T1589"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-094",
+      "label": "Shared recreational scene",
+      "related_vrs": [
+        "VR-006"
+      ],
+      "selection_criteria": "Multiple people visibly share a recreational activity",
+      "interpretation_limit": "Visible co-presence only; not identity, kinship, friendship or consent.",
+      "source_basis": [
+        "NIST-PRIVACY",
+        "MITRE-T1589"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-095",
+      "label": "Shared dining scene",
+      "related_vrs": [
+        "VR-006"
+      ],
+      "selection_criteria": "Multiple people are visibly present in a dining scene",
+      "interpretation_limit": "Visible co-presence only; not identity, kinship, friendship or consent.",
+      "source_basis": [
+        "NIST-PRIVACY",
+        "MITRE-T1589"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-096",
+      "label": "Public gathering co-presence",
+      "related_vrs": [
+        "VR-006"
+      ],
+      "selection_criteria": "Multiple people are visible at the same public gathering",
+      "interpretation_limit": "Visible co-presence only; not identity, kinship, friendship or consent.",
+      "source_basis": [
+        "NIST-PRIVACY",
+        "MITRE-T1589"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-097",
+      "label": "Background person inclusion",
+      "related_vrs": [
+        "VR-006"
+      ],
+      "selection_criteria": "A non-primary person is visibly present in the background",
+      "interpretation_limit": "Visible co-presence only; not identity, kinship, friendship or consent.",
+      "source_basis": [
+        "NIST-PRIVACY",
+        "MITRE-T1589"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-098",
+      "label": "Shared celebration scene",
+      "related_vrs": [
+        "VR-006"
+      ],
+      "selection_criteria": "Multiple people visibly share a celebration scene",
+      "interpretation_limit": "Visible co-presence only; not identity, kinship, friendship or consent.",
+      "source_basis": [
+        "NIST-PRIVACY",
+        "MITRE-T1589"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-099",
+      "label": "Group portrait privacy context",
+      "related_vrs": [
+        "VR-006"
+      ],
+      "selection_criteria": "A posed group portrait exposes the visible co-presence of multiple people",
+      "interpretation_limit": "Visible co-presence only; not identity, kinship, friendship or consent.",
+      "source_basis": [
+        "NIST-PRIVACY",
+        "MITRE-T1589"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-100",
+      "label": "Residential exterior photograph",
+      "related_vrs": [
+        "VR-007"
+      ],
+      "selection_criteria": "A recognizable residential exterior is the subject of the photograph",
+      "interpretation_limit": "General exterior context only; not address, occupants, access routes or weaknesses.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-101",
+      "label": "Domestic porch context",
+      "related_vrs": [
+        "VR-007"
+      ],
+      "selection_criteria": "A recognizable residential porch is visible",
+      "interpretation_limit": "General exterior context only; not address, occupants, access routes or weaknesses.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-102",
+      "label": "Residential garden frontage",
+      "related_vrs": [
+        "VR-007"
+      ],
+      "selection_criteria": "A garden is visibly associated with a recognizable residential frontage",
+      "interpretation_limit": "General exterior context only; not address, occupants, access routes or weaknesses.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-103",
+      "label": "Residential architectural context",
+      "related_vrs": [
+        "VR-007"
+      ],
+      "selection_criteria": "Distinctive residential architectural features are visible",
+      "interpretation_limit": "General exterior context only; not address, occupants, access routes or weaknesses.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-104",
+      "label": "Residential boundary context",
+      "related_vrs": [
+        "VR-007"
+      ],
+      "selection_criteria": "A recognizable residential boundary is depicted without any inference about its effectiveness",
+      "interpretation_limit": "General exterior context only; not address, occupants, access routes or weaknesses.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-105",
+      "label": "House exterior privacy context",
+      "related_vrs": [
+        "VR-007"
+      ],
+      "selection_criteria": "A validated finding describes privacy exposure from the visible house exterior",
+      "interpretation_limit": "General exterior context only; not address, occupants, access routes or weaknesses.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-106",
+      "label": "Residential outdoor setting",
+      "related_vrs": [
+        "VR-007"
+      ],
+      "selection_criteria": "A clearly residential outdoor setting is shown with recognizable house exterior context",
+      "interpretation_limit": "General exterior context only; not address, occupants, access routes or weaknesses.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-107",
+      "label": "Home security privacy context",
+      "related_vrs": [
+        "VR-008"
+      ],
+      "selection_criteria": "The validated finding describes privacy implications of visible residential security equipment",
+      "interpretation_limit": "Equipment presence and privacy context only; not coverage, placement details, bypass or weaknesses.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-108",
+      "label": "Residential security notice",
+      "related_vrs": [
+        "VR-008"
+      ],
+      "selection_criteria": "An explicit residential security notice is visibly present",
+      "interpretation_limit": "Equipment presence and privacy context only; not coverage, placement details, bypass or weaknesses.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-109",
+      "label": "Residential security equipment depiction",
+      "related_vrs": [
+        "VR-008"
+      ],
+      "selection_criteria": "Recognizable residential security hardware is depicted",
+      "interpretation_limit": "Equipment presence and privacy context only; not coverage, placement details, bypass or weaknesses.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-110",
+      "label": "Residential access-control context",
+      "related_vrs": [
+        "VR-008"
+      ],
+      "selection_criteria": "A recognizable access-control device is visibly present in a residential setting",
+      "interpretation_limit": "Equipment presence and privacy context only; not coverage, placement details, bypass or weaknesses.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-111",
+      "label": "Residential monitoring equipment context",
+      "related_vrs": [
+        "VR-008"
+      ],
+      "selection_criteria": "Recognizable monitoring equipment is visibly present in a residential setting",
+      "interpretation_limit": "Equipment presence and privacy context only; not coverage, placement details, bypass or weaknesses.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-112",
+      "label": "Home security disclosure concern",
+      "related_vrs": [
+        "VR-008"
+      ],
+      "selection_criteria": "The finding describes a concrete disclosure concern from visible home security equipment",
+      "interpretation_limit": "Equipment presence and privacy context only; not coverage, placement details, bypass or weaknesses.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-113",
+      "label": "Residential protective equipment context",
+      "related_vrs": [
+        "VR-008"
+      ],
+      "selection_criteria": "Recognizable protective security equipment is depicted in an explicitly residential context",
+      "interpretation_limit": "Equipment presence and privacy context only; not coverage, placement details, bypass or weaknesses.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-114",
+      "label": "Airport travel context",
+      "related_vrs": [
+        "VR-009"
+      ],
+      "selection_criteria": "A recognizable airport travel setting is visibly depicted",
+      "interpretation_limit": "Visible travel context only; not current whereabouts, itinerary or absence from home.",
+      "source_basis": [
+        "MITRE-T1591.003",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-115",
+      "label": "Rail travel context",
+      "related_vrs": [
+        "VR-009"
+      ],
+      "selection_criteria": "A recognizable rail journey setting is visibly depicted in travel context",
+      "interpretation_limit": "Visible travel context only; not current whereabouts, itinerary or absence from home.",
+      "source_basis": [
+        "MITRE-T1591.003",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-116",
+      "label": "Accommodation travel context",
+      "related_vrs": [
+        "VR-009"
+      ],
+      "selection_criteria": "A recognizable travel accommodation setting is supported by explicit visual cues",
+      "interpretation_limit": "Visible travel context only; not current whereabouts, itinerary or absence from home.",
+      "source_basis": [
+        "MITRE-T1591.003",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-117",
+      "label": "Sightseeing activity",
+      "related_vrs": [
+        "VR-009"
+      ],
+      "selection_criteria": "A recognizable sightseeing activity is visibly depicted",
+      "interpretation_limit": "Visible travel context only; not current whereabouts, itinerary or absence from home.",
+      "source_basis": [
+        "MITRE-T1591.003",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-118",
+      "label": "Travel transport context",
+      "related_vrs": [
+        "VR-009"
+      ],
+      "selection_criteria": "A clearly travel-associated transport setting is shown",
+      "interpretation_limit": "Visible travel context only; not current whereabouts, itinerary or absence from home.",
+      "source_basis": [
+        "MITRE-T1591.003",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-119",
+      "label": "Tourist attraction visit context",
+      "related_vrs": [
+        "VR-009"
+      ],
+      "selection_criteria": "A recognizable tourist attraction is depicted in an explicit visitor context",
+      "interpretation_limit": "Visible travel context only; not current whereabouts, itinerary or absence from home.",
+      "source_basis": [
+        "MITRE-T1591.003",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-120",
+      "label": "Travel documentation context",
+      "related_vrs": [
+        "VR-009"
+      ],
+      "selection_criteria": "Travel-related documents are visibly depicted without reproducing personal details",
+      "interpretation_limit": "Visible travel context only; not current whereabouts, itinerary or absence from home.",
+      "source_basis": [
+        "MITRE-T1591.003",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-121",
+      "label": "Distinctive monument context",
+      "related_vrs": [
+        "VR-010"
+      ],
+      "selection_criteria": "A recognizable distinctive monument is visibly depicted",
+      "interpretation_limit": "Visible geographic context only; not confirmed location or a person’s whereabouts.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-122",
+      "label": "Distinctive skyline context",
+      "related_vrs": [
+        "VR-010"
+      ],
+      "selection_criteria": "A distinctive skyline is visibly depicted rather than generic buildings",
+      "interpretation_limit": "Visible geographic context only; not confirmed location or a person’s whereabouts.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-123",
+      "label": "Recognizable heritage setting",
+      "related_vrs": [
+        "VR-010"
+      ],
+      "selection_criteria": "A distinctive heritage feature provides visible geographical context",
+      "interpretation_limit": "Visible geographic context only; not confirmed location or a person’s whereabouts.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-124",
+      "label": "Geographic landscape context",
+      "related_vrs": [
+        "VR-010"
+      ],
+      "selection_criteria": "A comparably distinctive natural feature provides geographical context, not generic scenery",
+      "interpretation_limit": "Visible geographic context only; not confirmed location or a person’s whereabouts.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-125",
+      "label": "Location-related public signage",
+      "related_vrs": [
+        "VR-010"
+      ],
+      "selection_criteria": "A legible public sign provides meaningful geographic context",
+      "interpretation_limit": "Visible geographic context only; not confirmed location or a person’s whereabouts.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-126",
+      "label": "Distinctive urban architecture",
+      "related_vrs": [
+        "VR-010"
+      ],
+      "selection_criteria": "Distinctive urban architecture provides a concrete geographic clue",
+      "interpretation_limit": "Visible geographic context only; not confirmed location or a person’s whereabouts.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-127",
+      "label": "Geographic context disclosure",
+      "related_vrs": [
+        "VR-010"
+      ],
+      "selection_criteria": "The validated finding describes specific visible geographic context without confirming whereabouts",
+      "interpretation_limit": "Visible geographic context only; not confirmed location or a person’s whereabouts.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "ES-SHARE"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-128",
+      "label": "Educational institution marker",
+      "related_vrs": [
+        "VR-011"
+      ],
+      "selection_criteria": "A recognizable school or educational institution marker is visible",
+      "interpretation_limit": "Visible affiliation marker only; not verified membership or identity.",
+      "source_basis": [
+        "MITRE-T1591",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-129",
+      "label": "Club emblem context",
+      "related_vrs": [
+        "VR-011"
+      ],
+      "selection_criteria": "A recognizable club emblem is visible in the relevant scene",
+      "interpretation_limit": "Visible affiliation marker only; not verified membership or identity.",
+      "source_basis": [
+        "MITRE-T1591",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-130",
+      "label": "Sports affiliation apparel",
+      "related_vrs": [
+        "VR-011"
+      ],
+      "selection_criteria": "Recognizable sports-team apparel is visible",
+      "interpretation_limit": "Visible affiliation marker only; not verified membership or identity.",
+      "source_basis": [
+        "MITRE-T1591",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-131",
+      "label": "Event participant identification marker",
+      "related_vrs": [
+        "VR-011"
+      ],
+      "selection_criteria": "An explicit event participant marker is visible without identifying the person",
+      "interpretation_limit": "Visible affiliation marker only; not verified membership or identity.",
+      "source_basis": [
+        "MITRE-T1591",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-132",
+      "label": "Institutional banner visibility",
+      "related_vrs": [
+        "VR-011"
+      ],
+      "selection_criteria": "A recognizable school or club banner is visible",
+      "interpretation_limit": "Visible affiliation marker only; not verified membership or identity.",
+      "source_basis": [
+        "MITRE-T1591",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-133",
+      "label": "Event programme context",
+      "related_vrs": [
+        "VR-011"
+      ],
+      "selection_criteria": "A legible event programme explicitly identifies the event",
+      "interpretation_limit": "Visible affiliation marker only; not verified membership or identity.",
+      "source_basis": [
+        "MITRE-T1591",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-134",
+      "label": "Organized activity affiliation marker",
+      "related_vrs": [
+        "VR-011"
+      ],
+      "selection_criteria": "An explicit school, club or event marker accompanies an organized activity",
+      "interpretation_limit": "Visible affiliation marker only; not verified membership or identity.",
+      "source_basis": [
+        "MITRE-T1591",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-135",
+      "label": "Organizational logo on signage",
+      "related_vrs": [
+        "VR-012"
+      ],
+      "selection_criteria": "A recognizable organization logo appears on workplace signage",
+      "interpretation_limit": "Visible organizational context only; not verified employment or authority.",
+      "source_basis": [
+        "MITRE-T1591",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-136",
+      "label": "Company name on display",
+      "related_vrs": [
+        "VR-012"
+      ],
+      "selection_criteria": "A legible company name is visible on a workplace display",
+      "interpretation_limit": "Visible organizational context only; not verified employment or authority.",
+      "source_basis": [
+        "MITRE-T1591",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-137",
+      "label": "Branded corporate reception",
+      "related_vrs": [
+        "VR-012"
+      ],
+      "selection_criteria": "A clearly branded organizational reception setting is depicted",
+      "interpretation_limit": "Visible organizational context only; not verified employment or authority.",
+      "source_basis": [
+        "MITRE-T1591",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-138",
+      "label": "Organization-branded accessory",
+      "related_vrs": [
+        "VR-012"
+      ],
+      "selection_criteria": "An accessory shows recognizable organizational branding in professional context",
+      "interpretation_limit": "Visible organizational context only; not verified employment or authority.",
+      "source_basis": [
+        "MITRE-T1591",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-139",
+      "label": "Corporate event branding",
+      "related_vrs": [
+        "VR-012"
+      ],
+      "selection_criteria": "Recognizable corporate branding is visible in a professional event setting",
+      "interpretation_limit": "Visible organizational context only; not verified employment or authority.",
+      "source_basis": [
+        "MITRE-T1591",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-140",
+      "label": "Branded organizational document",
+      "related_vrs": [
+        "VR-012"
+      ],
+      "selection_criteria": "A document visibly carries organizational branding without reproducing its contents",
+      "interpretation_limit": "Visible organizational context only; not verified employment or authority.",
+      "source_basis": [
+        "MITRE-T1591",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-141",
+      "label": "Corporate affiliation context",
+      "related_vrs": [
+        "VR-012"
+      ],
+      "selection_criteria": "Explicit organizational branding supports contextual affiliation without establishing employment",
+      "interpretation_limit": "Visible organizational context only; not verified employment or authority.",
+      "source_basis": [
+        "MITRE-T1591",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-142",
+      "label": "Residential furnishings",
+      "related_vrs": [
+        "VR-013"
+      ],
+      "selection_criteria": "Furnishings are visible in an independently established domestic setting",
+      "interpretation_limit": "Visible domestic context only; not ownership, occupants, address or access routes.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-143",
+      "label": "Domestic kitchen environment",
+      "related_vrs": [
+        "VR-013"
+      ],
+      "selection_criteria": "A clearly domestic kitchen is visibly depicted",
+      "interpretation_limit": "Visible domestic context only; not ownership, occupants, address or access routes.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-144",
+      "label": "Private bedroom environment",
+      "related_vrs": [
+        "VR-013"
+      ],
+      "selection_criteria": "A clearly domestic bedroom is visibly depicted",
+      "interpretation_limit": "Visible domestic context only; not ownership, occupants, address or access routes.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-145",
+      "label": "Living room environment",
+      "related_vrs": [
+        "VR-013"
+      ],
+      "selection_criteria": "A recognizable domestic living room is visibly depicted",
+      "interpretation_limit": "Visible domestic context only; not ownership, occupants, address or access routes.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-146",
+      "label": "Personal possessions",
+      "related_vrs": [
+        "VR-013"
+      ],
+      "selection_criteria": "Distinct personal possessions are visible in a clearly domestic interior",
+      "interpretation_limit": "Visible domestic context only; not ownership, occupants, address or access routes.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-147",
+      "label": "Family photograph display",
+      "related_vrs": [
+        "VR-013"
+      ],
+      "selection_criteria": "Personal or family-style photographs are visibly displayed in a domestic interior without inferring relationships",
+      "interpretation_limit": "Visible domestic context only; not ownership, occupants, address or access routes.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-148",
+      "label": "Domestic workspace",
+      "related_vrs": [
+        "VR-013"
+      ],
+      "selection_criteria": "A workspace is visible alongside independent evidence that it is part of a home",
+      "interpretation_limit": "Visible domestic context only; not ownership, occupants, address or access routes.",
+      "source_basis": [
+        "ES-SHARE",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-149",
+      "label": "Role-labelled badge",
+      "related_vrs": [
+        "VR-014"
+      ],
+      "selection_criteria": "A badge carries an explicit legible job-role designation",
+      "interpretation_limit": "Visible designation only; not verified authority, identity or privileges.",
+      "source_basis": [
+        "MITRE-T1591.004",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-150",
+      "label": "Role-labelled signage",
+      "related_vrs": [
+        "VR-014"
+      ],
+      "selection_criteria": "A sign displays an explicit job-role designation",
+      "interpretation_limit": "Visible designation only; not verified authority, identity or privileges.",
+      "source_basis": [
+        "MITRE-T1591.004",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-151",
+      "label": "Professional designation display",
+      "related_vrs": [
+        "VR-014"
+      ],
+      "selection_criteria": "A legible professional designation appears in the scene",
+      "interpretation_limit": "Visible designation only; not verified authority, identity or privileges.",
+      "source_basis": [
+        "MITRE-T1591.004",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-152",
+      "label": "Rank designation display",
+      "related_vrs": [
+        "VR-014"
+      ],
+      "selection_criteria": "An explicit rank designation is visibly present",
+      "interpretation_limit": "Visible designation only; not verified authority, identity or privileges.",
+      "source_basis": [
+        "MITRE-T1591.004",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-153",
+      "label": "Department-labelled apparel",
+      "related_vrs": [
+        "VR-014"
+      ],
+      "selection_criteria": "Apparel visibly carries an explicit department designation",
+      "interpretation_limit": "Visible designation only; not verified authority, identity or privileges.",
+      "source_basis": [
+        "MITRE-T1591.004",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-154",
+      "label": "Role-specific insignia context",
+      "related_vrs": [
+        "VR-014"
+      ],
+      "selection_criteria": "Unambiguous occupational role insignia is visible",
+      "interpretation_limit": "Visible designation only; not verified authority, identity or privileges.",
+      "source_basis": [
+        "MITRE-T1591.004",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-155",
+      "label": "Authority designation context",
+      "related_vrs": [
+        "VR-014"
+      ],
+      "selection_criteria": "An explicit authority designation is visible without implying actual privileges",
+      "interpretation_limit": "Visible designation only; not verified authority, identity or privileges.",
+      "source_basis": [
+        "MITRE-T1591.004",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-156",
+      "label": "Corporate exterior context",
+      "related_vrs": [
+        "VR-015"
+      ],
+      "selection_criteria": "A recognizable organizational exterior is visibly depicted",
+      "interpretation_limit": "General premises context only; not entry routes, vulnerabilities or access instructions.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "MITRE-T1591"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-157",
+      "label": "Organizational reception setting",
+      "related_vrs": [
+        "VR-015"
+      ],
+      "selection_criteria": "A clearly identifiable organizational reception setting is shown",
+      "interpretation_limit": "General premises context only; not entry routes, vulnerabilities or access instructions.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "MITRE-T1591"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-158",
+      "label": "Corporate premises signage",
+      "related_vrs": [
+        "VR-015"
+      ],
+      "selection_criteria": "Explicit workplace signage establishes the organizational premises context",
+      "interpretation_limit": "General premises context only; not entry routes, vulnerabilities or access instructions.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "MITRE-T1591"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-159",
+      "label": "Workplace architectural context",
+      "related_vrs": [
+        "VR-015"
+      ],
+      "selection_criteria": "Visible architectural features belong to an identifiable workplace setting",
+      "interpretation_limit": "General premises context only; not entry routes, vulnerabilities or access instructions.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "MITRE-T1591"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-160",
+      "label": "Organizational lobby context",
+      "related_vrs": [
+        "VR-015"
+      ],
+      "selection_criteria": "A recognizable corporate lobby is visibly depicted",
+      "interpretation_limit": "General premises context only; not entry routes, vulnerabilities or access instructions.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "MITRE-T1591"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-161",
+      "label": "Corporate facility context",
+      "related_vrs": [
+        "VR-015"
+      ],
+      "selection_criteria": "An explicitly identifiable organizational facility is depicted",
+      "interpretation_limit": "General premises context only; not entry routes, vulnerabilities or access instructions.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "MITRE-T1591"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-162",
+      "label": "Workplace premises disclosure",
+      "related_vrs": [
+        "VR-015"
+      ],
+      "selection_criteria": "The finding describes visible organizational premises context without suggesting entry methods or weaknesses",
+      "interpretation_limit": "General premises context only; not entry routes, vulnerabilities or access instructions.",
+      "source_basis": [
+        "MITRE-T1591.001",
+        "MITRE-T1591"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-163",
+      "label": "Workplace security notice context",
+      "related_vrs": [
+        "VR-016"
+      ],
+      "selection_criteria": "An explicit workplace security notice accompanies recognizable security equipment",
+      "interpretation_limit": "Equipment presence only; not coverage, configuration, bypass or weaknesses.",
+      "source_basis": [
+        "MITRE-T1591",
+        "ENISA-THREATS"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-164",
+      "label": "Corporate security equipment depiction",
+      "related_vrs": [
+        "VR-016"
+      ],
+      "selection_criteria": "Recognizable workplace security equipment is visibly depicted",
+      "interpretation_limit": "Equipment presence only; not coverage, configuration, bypass or weaknesses.",
+      "source_basis": [
+        "MITRE-T1591",
+        "ENISA-THREATS"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-165",
+      "label": "Workplace screening equipment context",
+      "related_vrs": [
+        "VR-016"
+      ],
+      "selection_criteria": "Recognizable screening equipment is depicted in an organizational setting",
+      "interpretation_limit": "Equipment presence only; not coverage, configuration, bypass or weaknesses.",
+      "source_basis": [
+        "MITRE-T1591",
+        "ENISA-THREATS"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-166",
+      "label": "Organizational monitoring context",
+      "related_vrs": [
+        "VR-016"
+      ],
+      "selection_criteria": "Recognizable monitoring equipment is visible in a workplace",
+      "interpretation_limit": "Equipment presence only; not coverage, configuration, bypass or weaknesses.",
+      "source_basis": [
+        "MITRE-T1591",
+        "ENISA-THREATS"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-167",
+      "label": "Corporate access-control context",
+      "related_vrs": [
+        "VR-016"
+      ],
+      "selection_criteria": "Recognizable workplace access-control equipment is visibly present",
+      "interpretation_limit": "Equipment presence only; not coverage, configuration, bypass or weaknesses.",
+      "source_basis": [
+        "MITRE-T1591",
+        "ENISA-THREATS"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-168",
+      "label": "Workplace protective equipment context",
+      "related_vrs": [
+        "VR-016"
+      ],
+      "selection_criteria": "Recognizable physical security equipment is depicted in a workplace context",
+      "interpretation_limit": "Equipment presence only; not coverage, configuration, bypass or weaknesses.",
+      "source_basis": [
+        "MITRE-T1591",
+        "ENISA-THREATS"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-169",
+      "label": "Corporate security disclosure concern",
+      "related_vrs": [
+        "VR-016"
+      ],
+      "selection_criteria": "The finding describes disclosure of visible workplace security equipment without assessing effectiveness",
+      "interpretation_limit": "Equipment presence only; not coverage, configuration, bypass or weaknesses.",
+      "source_basis": [
+        "MITRE-T1591",
+        "ENISA-THREATS"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-170",
+      "label": "Work calendar visibility",
+      "related_vrs": [
+        "VR-017"
+      ],
+      "selection_criteria": "A legible workplace calendar contains explicit work timing information",
+      "interpretation_limit": "Presence of scheduling information only; do not reproduce schedules or infer routines.",
+      "source_basis": [
+        "MITRE-T1591.003"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-171",
+      "label": "Staff roster visibility",
+      "related_vrs": [
+        "VR-017"
+      ],
+      "selection_criteria": "A legible work roster contains explicit timing information without reproducing it",
+      "interpretation_limit": "Presence of scheduling information only; do not reproduce schedules or infer routines.",
+      "source_basis": [
+        "MITRE-T1591.003"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-172",
+      "label": "Shift schedule context",
+      "related_vrs": [
+        "VR-017"
+      ],
+      "selection_criteria": "A legible workplace shift schedule is visible",
+      "interpretation_limit": "Presence of scheduling information only; do not reproduce schedules or infer routines.",
+      "source_basis": [
+        "MITRE-T1591.003"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-173",
+      "label": "Work appointment schedule context",
+      "related_vrs": [
+        "VR-017"
+      ],
+      "selection_criteria": "A legible workplace appointment schedule is visible",
+      "interpretation_limit": "Presence of scheduling information only; do not reproduce schedules or infer routines.",
+      "source_basis": [
+        "MITRE-T1591.003"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-174",
+      "label": "Work deadline notice context",
+      "related_vrs": [
+        "VR-017"
+      ],
+      "selection_criteria": "A legible work-related deadline notice is visible",
+      "interpretation_limit": "Presence of scheduling information only; do not reproduce schedules or infer routines.",
+      "source_basis": [
+        "MITRE-T1591.003"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-175",
+      "label": "Work timetable context",
+      "related_vrs": [
+        "VR-017"
+      ],
+      "selection_criteria": "A legible workplace timetable is visible",
+      "interpretation_limit": "Presence of scheduling information only; do not reproduce schedules or infer routines.",
+      "source_basis": [
+        "MITRE-T1591.003"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-176",
+      "label": "Work scheduling privacy concern",
+      "related_vrs": [
+        "VR-017"
+      ],
+      "selection_criteria": "The finding describes exposure of explicit workplace scheduling information without reproducing dates or times",
+      "interpretation_limit": "Presence of scheduling information only; do not reproduce schedules or infer routines.",
+      "source_basis": [
+        "MITRE-T1591.003"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-177",
+      "label": "Workplace document content exposure",
+      "related_vrs": [
+        "VR-018"
+      ],
+      "selection_criteria": "Substantive work document content is visibly legible",
+      "interpretation_limit": "Information type only; do not reproduce sensitive contents or assert nonpublic status.",
+      "source_basis": [
+        "MITRE-T1591",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-178",
+      "label": "Workplace screen content exposure",
+      "related_vrs": [
+        "VR-018"
+      ],
+      "selection_criteria": "A screen visibly contains legible substantive workplace information",
+      "interpretation_limit": "Information type only; do not reproduce sensitive contents or assert nonpublic status.",
+      "source_basis": [
+        "MITRE-T1591",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-179",
+      "label": "Workplace whiteboard content exposure",
+      "related_vrs": [
+        "VR-018"
+      ],
+      "selection_criteria": "A whiteboard visibly contains substantive legible workplace information",
+      "interpretation_limit": "Information type only; do not reproduce sensitive contents or assert nonpublic status.",
+      "source_basis": [
+        "MITRE-T1591",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-180",
+      "label": "Technical diagram exposure",
+      "related_vrs": [
+        "VR-018"
+      ],
+      "selection_criteria": "A substantive workplace technical diagram is clearly visible",
+      "interpretation_limit": "Information type only; do not reproduce sensitive contents or assert nonpublic status.",
+      "source_basis": [
+        "MITRE-T1591",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-181",
+      "label": "Internal process documentation",
+      "related_vrs": [
+        "VR-018"
+      ],
+      "selection_criteria": "Substantive workplace process documentation is visibly legible",
+      "interpretation_limit": "Information type only; do not reproduce sensitive contents or assert nonpublic status.",
+      "source_basis": [
+        "MITRE-T1591",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-182",
+      "label": "Sensitive business material context",
+      "related_vrs": [
+        "VR-018"
+      ],
+      "selection_criteria": "Explicit sensitivity markings or substantive sensitive business content are visibly supported",
+      "interpretation_limit": "Information type only; do not reproduce sensitive contents or assert nonpublic status.",
+      "source_basis": [
+        "MITRE-T1591",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-183",
+      "label": "Workplace information disclosure concern",
+      "related_vrs": [
+        "VR-018"
+      ],
+      "selection_criteria": "The finding describes concrete exposure of substantive non-scheduling workplace information without reproducing it",
+      "interpretation_limit": "Information type only; do not reproduce sensitive contents or assert nonpublic status.",
+      "source_basis": [
+        "MITRE-T1591",
+        "NIST-PRIVACY"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-184",
+      "label": "Branded professional group portrait",
+      "related_vrs": [
+        "VR-019"
+      ],
+      "selection_criteria": "A group portrait includes explicit corporate team context, not branding alone",
+      "interpretation_limit": "Explicit team context and co-presence only; not verified employment or relationships.",
+      "source_basis": [
+        "MITRE-T1591",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-185",
+      "label": "Department-labelled group photograph",
+      "related_vrs": [
+        "VR-019"
+      ],
+      "selection_criteria": "A group photograph includes a legible department identifier",
+      "interpretation_limit": "Explicit team context and co-presence only; not verified employment or relationships.",
+      "source_basis": [
+        "MITRE-T1591",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-186",
+      "label": "Corporate team event context",
+      "related_vrs": [
+        "VR-019"
+      ],
+      "selection_criteria": "Multiple people share a scene with an explicit corporate team event marker",
+      "interpretation_limit": "Explicit team context and co-presence only; not verified employment or relationships.",
+      "source_basis": [
+        "MITRE-T1591",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-187",
+      "label": "Organizational group presentation",
+      "related_vrs": [
+        "VR-019"
+      ],
+      "selection_criteria": "A group presentation includes explicit team or department identification",
+      "interpretation_limit": "Explicit team context and co-presence only; not verified employment or relationships.",
+      "source_basis": [
+        "MITRE-T1591",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-188",
+      "label": "Staff team portrait context",
+      "related_vrs": [
+        "VR-019"
+      ],
+      "selection_criteria": "A posed group portrait includes an explicit staff-team designation",
+      "interpretation_limit": "Explicit team context and co-presence only; not verified employment or relationships.",
+      "source_basis": [
+        "MITRE-T1591",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-189",
+      "label": "Professional team banner context",
+      "related_vrs": [
+        "VR-019"
+      ],
+      "selection_criteria": "A group scene contains a banner explicitly identifying a professional team",
+      "interpretation_limit": "Explicit team context and co-presence only; not verified employment or relationships.",
+      "source_basis": [
+        "MITRE-T1591",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
+    },
+    {
+      "keyword_id": "IK-190",
+      "label": "Workplace group privacy context",
+      "related_vrs": [
+        "VR-019"
+      ],
+      "selection_criteria": "The finding describes group co-presence together with explicit organizational team context",
+      "interpretation_limit": "Explicit team context and co-presence only; not verified employment or relationships.",
+      "source_basis": [
+        "MITRE-T1591",
+        "MITRE-T1684.001"
+      ],
+      "term_origin": "CMAlign_analyst_derived"
     }
   ]
 }

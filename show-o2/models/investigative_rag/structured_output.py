@@ -49,11 +49,15 @@ def structured_prompt(existing_prompt, retrieved_records):
 
         + "RULES:\n"
 
-        + "1. Select every retrieved VR entry that is visually relevant to the photograph. "
-        + "A VR entry does NOT require evidence of criminal activity to be applicable. "
-        + "Include entries related to privacy exposure, security information, contextual "
-        + "clues, or other investigative significance when supported by visible details. "
-        + "A retrieved entry is only a candidate; use exact allowed VR IDs and titles.\n"
+        # v3.3 STRICT APPLICABILITY — retrieval is not evidence.
+        + "1. A retrieved VR is only a candidate, not an instruction to report it. "
+        + "Report a VR only if concrete visible image evidence matches that "
+        + "VR's positive visual evidence requirements AND does not match "
+        + "its explicit exclusions. Topical relevance, retrieval rank, generic "
+        + "similarity, and possible risk by themselves are insufficient. "
+        + "Evidence of an actual crime or unauthorized sharing is NOT required "
+        + "when the photograph independently supports the described exposure. "
+        + "Use exact allowed VR IDs and titles.\n"
 
         # + "2. Generate one finding per applicable VR entry. "
         # + "An image may have MULTIPLE applicable VR entries. "
@@ -117,18 +121,17 @@ def structured_prompt(existing_prompt, retrieved_records):
         + "identity or security information exposure from relevant retrieved VRs. "
         + "If no substantive retrieved VR applies, return an empty findings list.\n"
 
-        # Improved private-interior applicability rule
-        + "12. Apply privacy and information-exposure criteria consistently "
-        + "across visually similar photographs. "
-        + "For private-interior VR entries, a visible kitchen, bedroom, "
-        + "living room, or personal workspace can be relevant when it reveals "
-        + "distinctive furnishings, personal belongings, room layout, "
-        + "or other contextual information. "
-        + "Do not require suspicious activity or proof of unauthorized sharing. "
-        + "Explain precisely what information the photograph exposes "
-        + "and how unauthorized distribution could potentially matter. "
-        + "Do not claim that generic furniture identifies a person, "
-        + "reveals an exact location, or establishes a security threat.\n"
+        # v3.3: avoid mistaking an ambiguous workspace for a residence.
+        + "12. Apply domestic-interior exposure consistently: a visible kitchen, "
+        + "bedroom, living room, or other clearly domestic/personal space may "
+        + "support a private-interior finding when actual interior layout, "
+        + "furnishings, or possessions are exposed. A desk, office chairs, "
+        + "bookshelves, computer, or generic personal items in an office/study "
+        + "do NOT on their own establish a private household. When the setting "
+        + "is ambiguous between a professional office and a home workspace, "
+        + "do not assert domestic status without independently visible "
+        + "residential cues. Do not infer identity, ownership, precise location, "
+        + "or unauthorized sharing.\n"
 
         + "13. Calibrate risk to the specificity and sensitivity of the "
         + "information visibly exposed. "
@@ -141,15 +144,27 @@ def structured_prompt(existing_prompt, retrieved_records):
         + "Confidence reflects evidential support for the complete finding, "
         + "not merely certainty that an object is visible.\n"
 
-        + "14. A VR finding must contain positive visual evidence matching "
-        + "the knowledge entry's required cues. "
-        + "Do not create a finding solely to describe missing evidence, "
-        + "such as the absence of distinctive landmarks, security equipment, "
-        + "criminal activity, or identifying information. "
-        + "For location-related VRs, require actual visible location clues. "
-        + "If the required cues are absent, omit that VR entirely. "
-        + "Do not output a speculative or Not assessable finding merely "
-        + "because a VR was retrieved.\n"
+        # v3.3: make omission of unsupported categories explicit.
+        + "14. Before emitting EACH finding, check: (a) which required positive "
+        + "visual cue is actually present, (b) whether the category's exclusion "
+        + "applies, and (c) what distinct information exposure is supported. "
+        + "If a required cue is absent, OMIT the VR altogether. Do not emit "
+        + "a low-confidence or Not assessable finding explaining why a VR "
+        + "does not apply. Not assessable is a risk value only for an otherwise "
+        + "visually supported finding, never a substitute for applicability. "
+        + "Avoid duplicate findings for a single exposure.\n"
+
+        + "15. Apply the same evidence rule to these common boundary cases: "
+        + "For VR-007, an ordinary interior room door is NOT evidence of a "
+        + "residential front entrance, visible house frontage, porch, or gate. "
+        + "For VR-010, generic houses, trees, roads, vehicles, or a distant "
+        + "unreadable sign are NOT a distinctive geographic clue; require a "
+        + "legible location-informative sign, recognizable landmark, notable "
+        + "skyline, or comparably specific visible clue. "
+        + "For VR-013, a professional or ambiguous office/study cannot be "
+        + "assumed to be a private household merely from desks, books, or "
+        + "personal-looking items. These are boundary examples, not rules "
+        + "that suppress genuinely supported findings.\n"
     )
 
 
@@ -179,13 +194,9 @@ def keyword_prompt(image_description, validated_findings):
     from .controlled_keywords import keyword_prompt as _controlled_keyword_prompt
     return _controlled_keyword_prompt(image_description, validated_findings)
 
-
-
 def parse_keyword_output(raw_output, validated_findings):
     from .controlled_keywords import parse_keyword_output as _controlled_parse_keyword_output
     return _controlled_parse_keyword_output(raw_output, validated_findings)
-
-
 
 def _unfence(s):
     s = s.strip()

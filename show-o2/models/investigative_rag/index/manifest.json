@@ -22,6 +22,6 @@
     "VR-019"
   ],
   "dimension": 384,
-  "corpus_sha256": "2c4083d87728a1a0e0ce691abc24fb7dcc8a2abf968ca250660a3b1da70dce56",
+  "corpus_sha256": "63de1294084a7e343dbd066b5ead0feb3e38c80292fa8af9599edefdb3da88f2",
   "similarity": "cosine_using_normalized_inner_product"
 }
