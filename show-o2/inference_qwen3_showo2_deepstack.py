@@ -25,7 +25,8 @@ from inference_qwen3_showo2_fusion_ablation_batch import (
 )
 
 # RAG_INTEGRATION_V1: retrieval is imported lazily only when enabled.
-from investigative_rag.inference_support import OBSERVATION_PROMPT, final_prompt
+#from investigative_rag.inference_support import OBSERVATION_PROMPT, final_prompt
+from models.investigative_rag.inference_support import OBSERVATION_PROMPT, final_prompt
 
 from investigative_rag.structured_output import (
     OUTPUT_FORMAT_VERSION,
@@ -81,7 +82,7 @@ OVERWRITE_EXISTING = False
 USE_RAG = True
 RAG_TOP_K = 5
 RAG_MIN_SCORE = None  # Do not use an uncalibrated similarity cutoff.
-RAG_DIR = SCRIPT_DIR / "investigative_rag"
+RAG_DIR = SCRIPT_DIR / "models" / "investigative_rag"
 RAG_OBSERVATION_MAX_TOKENS = 300
 SEED = 42
 
@@ -376,7 +377,9 @@ def process_image(image_path, jobs, checkpoints, args):
                     clean_up_tokenization_spaces=False,
                 )[0]
 
-                from investigative_rag.inference_support import retrieve_context
+                from models.investigative_rag.multiview_retrieval import (
+                    retrieve_context_multiview,
+                )
                 context, retrieved_knowledge = retrieve_context(
                     args.rag_retriever, rag_observation,
                     top_k=args.rag_top_k, min_score=args.rag_min_score,
@@ -533,7 +536,7 @@ def main():
     args.rag_retriever = None
     args.rag_provenance = None
     if args.use_rag:
-        from investigative_rag.inference_support import initialize_rag
+        from models.investigative_rag.multiview_retrieval import initialize_rag
         args.rag_retriever, args.rag_provenance = initialize_rag(
             args.rag_dir, top_k=args.rag_top_k
         )
